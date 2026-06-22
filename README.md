@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Swetha Sri 👋
 
-<!--
-**swethasri2005/swethasri2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student
 
-Here are some ideas to get you started:
+💻 Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Web Developer
+
+🤖 AI Enthusiast
+
+## About Me
+
+I am passionate about Python Programming, Web Development and Artificial Intelligence. I enjoy building real-world projects and continuously learning new technologies.
+
+## Technical Skills
+
+* Python
+* HTML
+* CSS
+* JavaScript
+* SQL
+* Flask
+* SQLite
+
+## Projects
+
+### Event Management System
+
+Developed using Python, Flask and SQLite for event registration and management.
+
+### Personal Portfolio Website
+
+Designed and developed a responsive portfolio website using HTML, CSS and JavaScript.
+
+## Connect With Me
+
+* GitHub: https://github.com/swethasri2005
+* LinkedIn: https://www.linkedin.com/in/sweths-r-0a5b25361
